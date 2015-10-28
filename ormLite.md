@@ -1,4 +1,4 @@
-# 事务
+事务
                 SQLiteDatabase db = DBHelper.getHelper(context)
 				.getReadableDatabase();
 		db.beginTransaction();
@@ -19,4 +19,4 @@
 					return null;
 				}
 		});
-# .selectColumns("id")//结果只包含该字段
+querybuilder().selectColumns("id").where()//结果只包含该字段
