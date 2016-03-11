@@ -5,4 +5,5 @@ ExpandableListView的group里添加button后不能展开的原因是button获取
 `for(int i = 0 ;i < groupList.size();i ++){ `
 `expandbleListview.expandGroup(i);`
 
-`}`
+`}` 
+如果使用adapter.notifyDataSetChanged();要在notify之后展开
