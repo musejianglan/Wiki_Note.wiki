@@ -2,4 +2,5 @@
 [android top 100](http://www.codeceo.com/article/github-top-100-android-libs.html)  
 [每个Android开发者都应该了解的资源列表](http://www.jianshu.com/p/e961f1633d7a)  
 [android studio 技巧](https://www.zhihu.com/question/27482725)  
-[maven ](http://search.maven.org/#search)
+[maven ](http://search.maven.org/#search)  
+[易佰教程](http://www.yiibai.com/)
