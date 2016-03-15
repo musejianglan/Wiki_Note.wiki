@@ -9,4 +9,5 @@
 [沉浸式状态栏](http://www.codeceo.com/article/android-translucent-system-bar.html)  
 [android 面试题](http://www.codeceo.com/article/android-interview-question.html)  
 [activity启动模式](http://www.codeceo.com/article/android-activity-launchmode.html)  
-[android Java和js交互](http://droidyue.com/blog/2014/09/20/interaction-between-java-and-javascript-in-android/)
+[android Java和js交互](http://droidyue.com/blog/2014/09/20/interaction-between-java-and-javascript-in-android/)  
+[面试技巧](http://www.codeceo.com/article/3-years-programmer-interview.html)
