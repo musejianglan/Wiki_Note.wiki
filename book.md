@@ -6,4 +6,5 @@
 [易佰教程](http://www.yiibai.com/)  
 [intellij激活](http://idea.lanyus.com/)  
 [ios top 100](https://github.com/Aufree/trip-to-iOS/blob/master/Top-100.md)  
-[沉浸式状态栏](http://www.codeceo.com/article/android-translucent-system-bar.html)
+[沉浸式状态栏](http://www.codeceo.com/article/android-translucent-system-bar.html)  
+[android 面试题](http://www.codeceo.com/article/android-interview-question.html)
