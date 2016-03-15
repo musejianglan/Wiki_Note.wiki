@@ -8,4 +8,5 @@
 [ios top 100](https://github.com/Aufree/trip-to-iOS/blob/master/Top-100.md)  
 [沉浸式状态栏](http://www.codeceo.com/article/android-translucent-system-bar.html)  
 [android 面试题](http://www.codeceo.com/article/android-interview-question.html)  
-[activity启动模式](http://www.codeceo.com/article/android-activity-launchmode.html)
+[activity启动模式](http://www.codeceo.com/article/android-activity-launchmode.html)  
+[android Java和js交互](http://droidyue.com/blog/2014/09/20/interaction-between-java-and-javascript-in-android/)
