@@ -24,3 +24,6 @@ d2j-dex2jar.bat c:\user\qting\classes.dex c:\user\qting\
 
 *下载JD-GUI(反编译jar神器),最新版下载链接JD-GUI下载 [JD-GUI](http://www.softpedia.com/get/Programming/Debuggers-Decompilers-Dissasemblers/JD-GUI.shtml)
 *解压之后,双击打开,直接把上一步得到的的classes-dex2jar.jar文件直接拖入JD-GUI里面,你就可以随意查看蜻蜓的源码了。
+
+
+[反编译](http://blog.csdn.net/guolin_blog/article/details/49738023)  
