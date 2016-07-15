@@ -13,7 +13,7 @@
 
 * compile 'com.google.code.gson:gson:2.7' // Gson  
 
-### Medgsin 
+### Material Design 
 
 * compile 'com.android.support:design:24.0.0'
 * compile 'com.android.support:support-v4:24.0.0' 
