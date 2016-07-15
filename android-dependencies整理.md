@@ -51,6 +51,10 @@
 
 * compile 'com.android.support:cardview-v7:23.1.1'
 
+### 注解
+
+* classpath 'com.jakewharton:butterknife-gradle-plugin:8.2.1'[butterknife](https://github.com/musejianglan/Wiki_Note/wiki/android-dependencies%E6%95%B4%E7%90%86)
+
 ### Rx 
 
 > 项目中还没有正式用过，只写过demo
