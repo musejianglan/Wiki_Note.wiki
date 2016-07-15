@@ -53,7 +53,7 @@
 
 ### 注解
 
-* classpath 'com.jakewharton:butterknife-gradle-plugin:8.2.1'[butterknife](https://github.com/musejianglan/Wiki_Note/wiki/android-dependencies%E6%95%B4%E7%90%86)
+* compile 'com.jakewharton:butterknife:8.2.1' [butterknife](https://github.com/musejianglan/Wiki_Note/wiki/android-dependencies%E6%95%B4%E7%90%86)
 
 ### Rx 
 
