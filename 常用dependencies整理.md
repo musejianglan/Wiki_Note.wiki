@@ -1,17 +1,21 @@
 ### 网络类
 
-* compile 'com.squareup.okhttp3:okhttp:3.4.1'// okhttp [okhttp]()  
+* compile 'com.squareup.okhttp3:okhttp:3.4.1'// okhttp [okhttp](https://github.com/square/okhttp) 
+* compile 'com.mcxiaoke.volley:library:1.0.19'// volley [volley](https://github.com/mcxiaoke/android-volley) 
+* compile 'org.xutils:xutils:3.3.36' // xutils [xUtils](https://github.com/wyouflf/xUtils3/tree/master)
 
 ### 图片加载
 
 * compile 'com.nostra13.universalimageloader:universal-image-loader:1.9.5'//universalimageloader
-* compile 'com.squareup.picasso:picasso:2.5.2'//picasso
+* compile 'com.squareup.picasso:picasso:2.5.2'//picasso [picasso](https://github.com/square/picasso)
 * compile 'com.github.bumptech.glide:glide:3.7.0'//Glide
 
 
 ### 解析类
 
-* compile 'com.google.code.gson:gson:2.7' // Gson  
+* compile 'com.google.code.gson:gson:2.7' // Gson 
+* compile group: 'com.alibaba', name: 'fastjson', version: '1.2.13'//Fastsjon
+* compile group: 'com.fasterxml.jackson.core', name: 'jackson-core', version: '2.8.0'// jackson
 
 ### Material Design 
 
