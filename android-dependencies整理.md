@@ -35,23 +35,14 @@
 * compile 'com.android.support:design:24.0.0'  // 表格中显示design包含的所有View
 
 |Widget Name|	Description|
-
 |---|---|
-
 |android.support.design.widget.TextInputLayout|	强大带提示的MD风格的EditText|
-
 |android.support.design.widget.FloatingActionButton|	MD风格的圆形按钮，来自于ImageView|
-
 |android.support.design.widget.Snackbar|	类似Toast，添加了简单的单个Action|
-
 |android.support.design.widget.TabLayout|	选项卡|
-
 |android.support.design.widget.NavigationView|	DrawerLayout的SlideMenu|
-
 |android.support.design.widget.CoordinatorLayout|	超级FrameLayout|
-
 |android.support.design.widget.AppBarLayout|	MD风格的滑动Layout|
-
 |android.support.design.widget.CollapsingToolbarLayout|	可折叠MD风格ToolbarLayout|
 
 * compile 'com.android.support:support-v4:24.0.0'
