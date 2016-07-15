@@ -1,5 +1,6 @@
 ### 网络类
 
+* compile 'com.squareup.okio:okio:1.9.0'//
 * compile 'com.squareup.okhttp3:okhttp:3.4.1'// okhttp [okhttp](https://github.com/square/okhttp) 
 * compile 'com.mcxiaoke.volley:library:1.0.19'// volley [volley](https://github.com/mcxiaoke/android-volley) 
 * compile 'org.xutils:xutils:3.3.36' // xutils [xUtils](https://github.com/wyouflf/xUtils3/tree/master)
@@ -10,6 +11,10 @@
 * compile 'com.squareup.picasso:picasso:2.5.2'//picasso [picasso](https://github.com/square/picasso)
 * compile 'com.github.bumptech.glide:glide:3.7.0'//Glide
 
+### 刷新
+
+* https://github.com/chrisbanes/Android-PullToRefresh/tree/master/library //直接把项目工程放进去
+* compile 'in.srain.cube:ultra-ptr:1.0.11' // 
 
 ### 解析类
 
