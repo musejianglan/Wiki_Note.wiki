@@ -1,16 +1,16 @@
 #### 通用ViewHolder
 ```
 public class ViewHolder {
-    public static <T extends View> T get(View view, int id) {
+    public static <T extends View> T get(View convertView, int resId) {
         SparseArray<View> viewHolder = (SparseArray<View>) view.getTag();
         if (viewHolder == null) {
             viewHolder = new SparseArray<View>();
-            view.setTag(viewHolder);
+            convertView.setTag(viewHolder);
         }
-        View childView = viewHolder.get(id);
+        View childView = viewHolder.get(resId);
         if (childView == null) {
-            childView = view.findViewById(id);
-            viewHolder.put(id, childView);
+            childView = convertView.findViewById(resId);
+            viewHolder.put(resId, childView);
         }
         return (T) childView;
     }
@@ -18,17 +18,6 @@ public class ViewHolder {
 ```
 #### Adapter中使用
 ```
-@Override
-public View getView(int position, View convertView, ViewGroup parent) {
-
-        if (convertView == null) {
-            convertView = LayoutInflater.from(mContext).inflate(R.layout.item_test, null);
-        }
-
-        TextView tv_name = ViewHolder.get(convertView , R.id.tv_name);
-
-        tv_name.setText(listBeans.get(position));
-
-        return convertView;
-    }
+TextView textView = ViewHolder.get(convertView , R.id.textView);
+textView.setText("");
 ```
