@@ -1,3 +1,6 @@
+### 第一次安装
+在Android Studio安装目录下的 bin 目录下，找到 idea.properties 文件，在文件最后追加 disable.android.first.run=true
+
 ### 自动导包
 Preferences -> Editor -> Auto Import -> Java
 
@@ -26,6 +29,10 @@ Settings->IDE Settings->Editor->Show quick doc on mouse move
 
 6.空行的Tab和空格被自动干掉
 Settings->IDE Settings->Editor->Other->Strip trailing spaces on Save->None
+
+7.Settings --> File Encodings 。建议将 IDE Encoding 、 Project Encoding 、 Properties Fiels 都设置成统一的编码。
+
+8.Settings --> Editor --> Appearance ，取消勾选 Show right margin (configured in Code Style options) 。
 
 
 ### 快捷键
