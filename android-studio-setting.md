@@ -34,6 +34,8 @@ Settings->IDE Settings->Editor->Other->Strip trailing spaces on Save->None
 
 8.Settings --> Editor --> Appearance ，取消勾选 Show right margin (configured in Code Style options) 。
 
+9.  Settings -> Build, Execution, Deployment -> Instant Run -> Restart activity on code changes。hot swap这种情况默认是重启Activity
+
 
 ### 快捷键
 1.像Eclipse那样快速跳出括号
