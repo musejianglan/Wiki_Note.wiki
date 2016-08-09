@@ -1,3 +1,20 @@
+### 获取屏幕密度
+```
+float xdpi = getResources().getDisplayMetrics().xdpi;
+float ydpi = getResources().getDisplayMetrics().ydpi;
+```
+
+> 其中xdpi代表屏幕宽度的dpi值，ydpi代表屏幕高度的dpi值，通常这两个值都是近乎相等或者极其接近的，在我的手机上这两个值都约等于403。那么403又代表着什么意思呢？我们直接参考下面这个表格就知道了：
+
+|dpi范围	        |       密度|
+|---|---|
+|0dpi ~ 120dpi	|       ldpi|
+|120dpi ~ 160dpi|	mdpi|
+|160dpi ~ 240dpi|	hdpi|
+|240dpi ~ 320dpi|	xhdpi|
+|320dpi ~ 480dpi|	xxhdpi|
+|480dpi ~ 640dpi|	xxxhdpi|
+
 ### 主流分辨率（2016-06）
 > 1280*720 xhdpi
 
