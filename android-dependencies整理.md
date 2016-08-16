@@ -47,9 +47,12 @@
 
 * compile 'com.android.support:support-v4:24.0.0'
 
+* compile 'com.android.support:appcompat-v7:21.0.3'
+
 * compile 'com.android.support:recyclerview-v7:23.1.1'
 
 * compile 'com.android.support:cardview-v7:23.1.1'
+
 
 ### 注解
 
