@@ -27,6 +27,7 @@
 * compile 'com.google.code.gson:gson:2.7' // Gson
 
 * compile group: 'com.alibaba', name: 'fastjson', version: '1.2.13'//Fastsjon
+* compile 'com.alibaba:fastjson:1.1.52.android'
 
 * compile group: 'com.fasterxml.jackson.core', name: 'jackson-core', version: '2.8.0'// jackson
 
