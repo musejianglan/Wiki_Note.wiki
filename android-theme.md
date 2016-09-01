@@ -4,8 +4,9 @@
 <item name="android:windowNoTitle">true</item>
 ```
 
-
-```
+### 取消actionbar
+1. `parent="Theme.AppCompat.Light.NoActionBar"`
+2. ```
   <style name="AppTheme.NoActionBar">
         <item name="windowActionBar">false</item>
         <item name="windowNoTitle">true</item>
