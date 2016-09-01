@@ -3,3 +3,12 @@
 <item name="android:windowIsTranslucent">true</item>
 <item name="android:windowNoTitle">true</item>
 ```
+
+
+```
+  <style name="AppTheme.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+```
